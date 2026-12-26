@@ -6,7 +6,6 @@ import { LibraryPage } from '../features/library/library-page';
 import { TitlePage } from '../features/library/title-page';
 import { LibraryProvider } from '../features/library/library-provider';
 import { SettingsPage } from '../features/settings/settings-page';
-import { AboutPage } from '../features/about/about-page';
 
 const queryClient = new QueryClient({
     defaultOptions: { queries: { retry: false }, mutations: { retry: false } },
@@ -42,7 +41,6 @@ function AppRoutes() {
                     />
                     <Route path="title/:id" element={<TitlePage />} />
                     <Route path="settings" element={<SettingsPage />} />
-                    <Route path="about" element={<AboutPage />} />
                     <Route path="*" element={<Navigate to="/" replace />} />
                 </Route>
             </Routes>

@@ -20,7 +20,6 @@ export const channels = {
 export interface AppInfo {
     name: string;
     version: string;
-    platform: string;
     development: boolean;
 }
 
