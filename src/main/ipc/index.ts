@@ -86,7 +86,6 @@ export function registerHandlers(deps: {
     handle(channels.appInfo, () => ({
         name: app.getName(),
         version: app.getVersion(),
-        platform: process.platform,
         development: !app.isPackaged,
     }));
 

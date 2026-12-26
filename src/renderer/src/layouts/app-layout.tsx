@@ -1,5 +1,5 @@
 import { NavLink, Outlet } from 'react-router-dom';
-import { Film, Clock, Tv, Settings, Info } from 'lucide-react';
+import { Film, Clock, Tv, Settings } from 'lucide-react';
 import appIcon from '../../../../resources/icon.png';
 import { appConfig } from '../../../shared/app-config';
 import { useLibrary } from '../features/library/library-provider';
@@ -10,7 +10,6 @@ const nav = [
     { to: '/movies', name: 'Movies', icon: Film },
     { to: '/tv', name: 'TV shows', icon: Tv },
     { to: '/settings', name: 'Settings', icon: Settings },
-    { to: '/about', name: 'About', icon: Info },
 ];
 
 export function AppLayout() {
